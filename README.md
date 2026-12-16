@@ -4,10 +4,10 @@
 
 I build AI systems that run themselves. I turn slow manual work into reliable automation: lead qualification, CRM pipelines, API integrations, AI agents and voice AI.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW-FF6B00?style=for-the-badge)](https://hussnainraza-ai.netlify.app/)
-[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hussnain-raza-automation/)
-[![Email](https://img.shields.io/badge/EMAIL-thehussnainraza294%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thehussnainraza294@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW-FF6B00?style=for-the-badge&labelColor=0D0D0D)](https://hussnainraza-ai.netlify.app/)
+[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-FF6B00?style=for-the-badge&labelColor=0D0D0D&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-FF6B00?style=for-the-badge&labelColor=0D0D0D)](https://www.linkedin.com/in/hussnain-raza-automation/)
+[![Email](https://img.shields.io/badge/EMAIL-thehussnainraza294%40gmail.com-FF6B00?style=for-the-badge&labelColor=0D0D0D&logo=gmail&logoColor=white)](mailto:thehussnainraza294@gmail.com)
 
 ---
 
@@ -22,6 +22,73 @@ I build AI systems that run themselves. I turn slow manual work into reliable au
 | **Voice AI** | Call handling, transcription and translation | Retell AI, ElevenLabs, Deepgram, Whisper |
 | **Backend development** | APIs and backend logic for automations and AI tools | Python, FastAPI, JavaScript |
 
+---
+
+## The stack I build with
+
+### Automation and orchestration
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-2563EB?style=for-the-badge)
+
+### Languages and frameworks
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+### AI and agents
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+### Voice AI
+![Retell AI](https://img.shields.io/badge/Retell%20AI-00A67E?style=for-the-badge)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
+![Deepgram](https://img.shields.io/badge/Deepgram-101820?style=for-the-badge&logo=deepgram&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-74AA9C?style=for-the-badge)
+
+### CRM and integrations
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge)
+![monday.com](https://img.shields.io/badge/monday.com-FF3D57?style=for-the-badge)
+![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+
+### Data, scraping and deployment
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Apify](https://img.shields.io/badge/Apify-1B263B?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+---
+
+## The tools, with opinions
+
+### n8n
+My first choice for connecting business tools. It is fast to build with, but large files and heavy execution data need planning. When the logic gets complex, I move that part into Python.
+
+### LangGraph
+I use it when an agent has to decide the next step and check the result. If the work is a simple fixed sequence, a normal workflow is enough.
+
+### API integrations
+The happy path is the easy part. I also plan for missing data, API errors and timeouts.
+
+### Voice AI
+Speed matters as much as accuracy. A slow reply makes a conversation feel broken.
+
+---
+
 ## How I design a system
 
 - **Problem first.** I ask about edge cases, data volume and what "done" means before building.
@@ -33,10 +100,6 @@ I build AI systems that run themselves. I turn slow manual work into reliable au
 ## From electrical technology to AI agents
 
 I studied Electrical Technology at Toba Polytechnic Technical Institute (2021 to 2024). Today I work on AI automation, with about 2 years of experience in n8n workflows, API integrations, AI agents, CRM automation and voice AI.
-
-## What I learned about AI in real use
-
-A working demo is only the start. In my own builds, slow replies and large files caused real problems. So I look at speed, data size and error handling early, not at the end.
 
 ## Systems I built
 
