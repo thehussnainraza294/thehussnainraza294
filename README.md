@@ -4,10 +4,10 @@
 
 I build AI systems that run themselves. I turn slow manual work into reliable automation: lead qualification, CRM pipelines, API integrations, AI agents and voice AI.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW-FF6B00?style=for-the-badge)](https://hussnainraza-ai.netlify.app/)
-[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hussnain-raza-automation/)
-[![Email](https://img.shields.io/badge/EMAIL-thehussnainraza294%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thehussnainraza294@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW-FF6B00?style=for-the-badge&labelColor=0D0D0D)](https://hussnainraza-ai.netlify.app/)
+[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-FF6B00?style=for-the-badge&labelColor=0D0D0D&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-FF6B00?style=for-the-badge&labelColor=0D0D0D)](https://www.linkedin.com/in/hussnain-raza-automation/)
+[![Email](https://img.shields.io/badge/EMAIL-thehussnainraza294%40gmail.com-FF6B00?style=for-the-badge&labelColor=0D0D0D&logo=gmail&logoColor=white)](mailto:thehussnainraza294@gmail.com)
 
 ---
 
