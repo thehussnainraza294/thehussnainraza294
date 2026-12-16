@@ -1,11 +1,11 @@
 # Hussnain Raza
 
-**AI Automation Engineer · n8n Expert · CRM & AI Agent Developer**
+**AI Automation Engineer · n8n Expert · CRM & AI Agent Developer · API Integrations**
 
-I build AI systems that run themselves. I turn slow manual work into reliable automation: lead qualification, CRM pipelines, AI agents and voice AI.
+I build AI systems that run themselves. I turn slow manual work into reliable automation: lead qualification, CRM pipelines, API integrations, AI agents and voice AI.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VIEW-FF6B00?style=for-the-badge)](https://hussnainraza-ai.netlify.app/)
-[![Available](https://img.shields.io/badge/AVAILABLE-FOR%20HIRE-007EC6?style=for-the-badge)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
+[![Upwork](https://img.shields.io/badge/UPWORK-HIRE%20ME-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01979a714b3621bec9)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hussnain-raza-automation/)
 [![Email](https://img.shields.io/badge/EMAIL-thehussnainraza294%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thehussnainraza294@gmail.com)
 
@@ -15,11 +15,12 @@ I build AI systems that run themselves. I turn slow manual work into reliable au
 
 | Area | What I deliver | What I use |
 |---|---|---|
+| **API integrations** | Connecting your tools, CRMs and apps so data moves automatically | REST APIs, Webhooks, n8n, Python |
 | **Workflow automation** | Repetitive business tasks turned into automatic workflows | n8n, Make, Zapier |
 | **AI agents** | Agents that read data, decide the next step and act | LangGraph, LangChain, Claude, OpenAI, Gemini |
 | **CRM automation** | Lead qualification, pipelines and record updates | GoHighLevel, HubSpot, Salesforce, monday.com |
 | **Voice AI** | Call handling, transcription and translation | Retell AI, ElevenLabs, Deepgram, Whisper |
-| **Backend and integrations** | APIs, webhooks and connections between tools | Python, FastAPI, JavaScript |
+| **Backend development** | APIs and backend logic for automations and AI tools | Python, FastAPI, JavaScript |
 
 ## How I design a system
 
@@ -31,7 +32,7 @@ I build AI systems that run themselves. I turn slow manual work into reliable au
 
 ## From electrical technology to AI agents
 
-I studied Electrical Technology at Toba Polytechnic Technical Institute (2021 to 2024). Today I work on AI automation, with about 2 years of experience in n8n workflows, AI agents, CRM automation and voice AI.
+I studied Electrical Technology at Toba Polytechnic Technical Institute (2021 to 2024). Today I work on AI automation, with about 2 years of experience in n8n workflows, API integrations, AI agents, CRM automation and voice AI.
 
 ## What I learned about AI in real use
 
